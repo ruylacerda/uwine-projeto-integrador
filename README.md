@@ -11,6 +11,22 @@ Análise da base `table31.csv` (cerca de 1,12 milhão de notas fiscais do clube 
 | A2 | Clusterização | Existem perfis naturais de clientes? | K-Means (k = 3) sobre log da renda e log do gasto | Silhueta de 0,62; grupos coincidem com ESSENTIAL (98,5%), VIP (91%) e PRIME (88,4%) |
 | A3 | Classificação | Qual o plano do cliente? | AdaBoost (melhor de 10 classificadores) | Acurácia de 95,4% no test e 95,5% em notas novas; 3,2% dos ESSENTIAL são candidatos a upgrade |
 
+## Problema e objetivos
+
+O UWine quer conhecer melhor os clientes do clube para direcionar ações comerciais. O projeto responde a três perguntas:
+
+1. **Quanto um cliente gasta por compra?** Estimar o valor da nota fiscal a partir do perfil, para prever receita de novos clientes.
+2. **Quais grupos de clientes existem?** Descobrir segmentos naturais sem usar rótulos.
+3. **Qual o plano de cada cliente?** Prever ESSENTIAL, VIP ou PRIME e encontrar clientes ESSENTIAL com perfil de plano superior, que são o público de uma campanha de upgrade.
+
+## Tecnologias
+
+- **Python 3** no Google Colab / Jupyter
+- **pandas** e **NumPy** para manipulação dos dados
+- **SciPy** para testes estatísticos (Kolmogorov-Smirnov, qui-quadrado, distribuição t)
+- **scikit-learn** para pré-processamento (`Pipeline`, `ColumnTransformer`, `StandardScaler`, `OneHotEncoder`), modelos (Regressão Linear, Ridge, KNN, Árvore de Decisão, Random Forest, Gradient Boosting, K-Means, SVM, Naive Bayes, QDA, Gaussian Process, MLP e AdaBoost) e métricas
+- **Matplotlib** e **seaborn** para os gráficos
+
 ## Estrutura
 
 ```
@@ -39,7 +55,7 @@ pip install -r requirements.txt
 jupyter notebook notebooks/AOP2_UWine_Parte2.ipynb
 ```
 
-No notebook, ajuste `CAMINHO_CSV` para `../data/table31.csv`. No Google Colab, use `/content/table31.csv` ou o caminho no Google Drive.
+No notebook, ajuste `CAMINHO_CSV` para `../data/table31.csv`. No Google Colab, envie a `table31.csv` pelo painel **Arquivos** (ícone de pasta à esquerda) e use `CAMINHO_CSV = 'table31.csv'`. O notebook completo roda em cerca de 10 minutos no Colab.
 
 ## Principais conclusões
 
