@@ -1,6 +1,6 @@
 # UWine: Projeto Integrador (Ciência de Dados, UVV)
 
-**Autor:** Janderson Ruy Lacerda
+**Autor:** Janderson Ruy Lacerda  
 **Disciplina:** Projeto Integrador (CD5tEad), Workflow Parte 2
 
 Análise da base `table31.csv` (cerca de 1,12 milhão de notas fiscais do clube de vinhos UWine) com três modelos de machine learning:
