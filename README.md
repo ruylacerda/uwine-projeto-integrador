@@ -2,6 +2,7 @@
 
 **Autor:** Janderson Ruy Lacerda  
 **Disciplina:** Projeto Integrador (CD5tEad), Workflow Parte 2
+**Vídeo de apresentação:** https://youtu.be/0D0dcTVdkbI
 
 Análise da base `table31.csv` (cerca de 1,12 milhão de notas fiscais do clube de vinhos UWine) com três modelos de machine learning:
 
@@ -31,6 +32,7 @@ O UWine quer conhecer melhor os clientes do clube para direcionar ações comerc
 
 ```
 notebooks/AOP2_UWine_Parte2.ipynb   notebook completo, executado, com código, gráficos e relatórios
+relatorio/AOP2_notebook_Colab.pdf   notebook executado no Colab, impresso em PDF (entrega da AOP2)
 relatorio/AOP2_UWine_Parte2.pdf     versão em PDF para leitura
 relatorio/AOP2_UWine_Parte2.docx    versão editável
 relatorio/AOP2_UWine_Parte2.html    notebook exportado em HTML
